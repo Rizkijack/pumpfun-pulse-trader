@@ -1,0 +1,10 @@
+# signing keypairs and API credentials never belong in a repository
+*keypair*.json
+!package.json
+credentials
+credentials.json
+.env
+# local run artefacts
+node_modules/
+transcripts.tar.gz
+*.log
