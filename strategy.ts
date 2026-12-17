@@ -68,7 +68,7 @@ export interface Params {
 
 export const DEFAULT_PARAMS: Params = {
   window: 40,
-  minAge: 8,
+  minAge: 2,
   maxAge: 900,
   minRq: 400_000_000n,
   maxRq: 40_000_000_000n,
@@ -84,7 +84,7 @@ export const DEFAULT_PARAMS: Params = {
   maxAdds: 1,
   buySlipBps: 1500,
   stopLoss: 0.25,
-  trail: 0.35,
+  trail: 0.4,
   trailArm: 0.03,
   takeProfit: 3,
   fadeWindow: 15,
